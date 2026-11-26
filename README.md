@@ -10,7 +10,7 @@ A plain HTML/CSS site. No build step. Open `index.html` in a browser to preview,
 - `project-1.html` (Hopp), `project-2.html` (Driving Range Proposal) Project detail pages
 - `resume.html` Resume
 - `contact.html` Contact
-- `assets/css/style.css` All styles (accent color `#46a2da` is set once at the top)
+- `assets/css/style.css` All styles (colors and fonts are set once at the top)
 - `assets/js/nav.js` Mobile menu toggle, the only script
 
 ## Still to add
